@@ -1,0 +1,85 @@
+OWASP TOP 10 VULNERABILITY ANALYSIS
+
+1. Broken Access Control
+
+Description: Users can access resources or perform actions without proper permission.
+
+Impact: Unauthorized access and data theft.
+
+Prevention: Implement proper access control and role-based permissions.
+
+2. Cryptographic Failures
+
+Description: Sensitive information is not properly protected using encryption.
+
+Impact: Password and personal data exposure.
+
+Prevention: Use strong encryption and HTTPS.
+
+3. Injection
+
+Description: Attackers insert malicious input into an application.
+
+Impact: Database access and data modification.
+
+Prevention: Use input validation and parameterized queries.
+
+4. Insecure Design
+
+Description: Security is not properly considered during application design.
+
+Impact: Application vulnerabilities and security risks.
+
+Prevention: Follow secure design principles.
+
+5. Security Misconfiguration
+
+Description: Incorrect security settings in servers or applications.
+
+Impact: Unauthorized access and information leakage.
+
+Prevention: Use secure configurations and disable unnecessary services.
+
+6. Vulnerable and Outdated Components
+
+Description: Applications use old or vulnerable software components.
+
+Impact: Attackers may exploit known vulnerabilities.
+
+Prevention: Regularly update software and libraries.
+
+7. Identification and Authentication Failures
+
+Description: Weak authentication and login mechanisms.
+
+Impact: Account compromise and unauthorized login.
+
+Prevention: Use strong passwords and multi-factor authentication.
+
+8. Software and Data Integrity Failures
+
+Description: Failure to verify software updates and data integrity.
+
+Impact: Malicious code or unauthorized data changes.
+
+Prevention: Use trusted sources and integrity verification.
+
+9. Security Logging and Monitoring Failures
+
+Description: Security events are not properly recorded or monitored.
+
+Impact: Attacks may remain undetected.
+
+Prevention: Maintain logs and monitor suspicious activities.
+
+10. Server-Side Request Forgery (SSRF)
+
+Description: Attackers trick a server into making unintended requests.
+
+Impact: Unauthorized access to internal resources.
+
+Prevention: Validate URLs and restrict outgoing server requests.
+
+Conclusion
+
+OWASP Top 10 helps developers understand common web application security risks. Identifying and preventing these vulnerabilities improves application security.

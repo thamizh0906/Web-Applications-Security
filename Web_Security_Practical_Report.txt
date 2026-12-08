@@ -1,0 +1,45 @@
+WEB APPLICATION SECURITY – PRACTICAL REPORT
+
+1. Aim
+
+To understand and perform basic web application security testing in an authorized testing environment.
+
+2. Tools Used
+
+- Web Browser
+- OWASP ZAP
+- Burp Suite Community Edition
+- OWASP Juice Shop (Practice Application)
+
+3. Practical Steps
+
+1. Open the authorized practice web application.
+2. Observe the website structure.
+3. Identify login and input fields.
+4. Inspect HTTP requests and responses.
+5. Check security headers.
+6. Perform basic security checks.
+7. Record observations and screenshots.
+
+4. Security Testing Areas
+
+- Authentication Testing
+- Access Control Testing
+- Input Validation Testing
+- Session Management Testing
+- Security Configuration Testing
+
+5. Expected Observations
+
+- Identify missing security protections.
+- Understand possible vulnerabilities.
+- Observe application responses.
+- Record security recommendations.
+
+6. Result
+
+Basic web application security testing methodology was studied and documented in an authorized practice environment.
+
+7. Conclusion
+
+Web application security testing helps identify weaknesses and improve the safety of web applications.

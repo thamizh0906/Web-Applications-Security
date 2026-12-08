@@ -1,0 +1,77 @@
+WEB APPLICATION SECURITY – LEARNING NOTES
+
+1. Introduction to Web Application Security
+
+Web Application Security is the process of protecting websites and web applications from cyber attacks.
+
+Importance:
+
+- Protects user information.
+- Prevents unauthorized access.
+- Protects sensitive data.
+- Maintains website security.
+
+2. HTTP and HTTPS
+
+HTTP: Hypertext Transfer Protocol is used to transfer data between web browsers and web servers.
+
+HTTPS: Hypertext Transfer Protocol Secure provides encrypted communication between browser and server.
+
+Difference:
+
+- HTTP is not encrypted.
+- HTTPS uses SSL/TLS encryption.
+- HTTPS provides better security.
+
+3. Cookies
+
+Cookies are small pieces of data stored in a user's browser.
+
+Uses:
+
+- Remember login information.
+- Store user preferences.
+- Maintain user sessions.
+
+4. Sessions
+
+A session stores user information temporarily on the server.
+
+Uses:
+
+- Maintain login status.
+- Track user activities.
+- Manage user authentication.
+
+5. Authentication
+
+Authentication is the process of verifying the identity of a user.
+
+Examples:
+
+- Username and password.
+- OTP verification.
+- Fingerprint authentication.
+
+6. Authorization
+
+Authorization determines what resources an authenticated user can access.
+
+Example: An administrator can access admin pages, while a normal user has limited access.
+
+7.OWASP Top 10 Vulnerabilities
+
+1.Broken Access Control
+2.Cryptographic Failures
+3.Injection
+4.Insecure Design
+5.Security Misconfiguration
+6.Vulnerable and Outdated Components
+7.Identification and Authentication Failures
+8.Software and Data Integrity Failures
+9.Security Logging and Monitoring Failures
+10.Server-Side Request Forgery (SSRF)
+
+Conclusion
+
+Web Application Security protects websites, servers and user information from cyber threats. Secure authentication, authorization, HTTPS and proper session management help improve security.
